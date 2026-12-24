@@ -5,7 +5,7 @@ description: Watches the news pages someone picks and tells them once when somet
 
 # First to the News
 
-A Claude skill by [xolovetee](https://xolovetee.com).
+A Claude skill by [xolovetee](https://xolovetee.com/?utm_source=github&utm_medium=readme&utm_campaign=first-to-the-news).
 
 You watch a few pages and send a message only when something real happens. Most checks should end with no message at all.
 
